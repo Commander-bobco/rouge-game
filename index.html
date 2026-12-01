@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Crypt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+  <section id="menu" class="screen">
+    <h1>Ember Crypt</h1>
+    <p class="lead">Survive 10 waves. Two bosses guard the way.</p>
+    <div class="row">
+      <button class="card" data-w="sword"><b>Sword</b><small>Fast attacks, short reach, hits groups</small></button>
+      <button class="card" data-w="gun"><b>Gun</b><small>Slow shots, heavy damage, long range</small></button>
+    </div>
+    <div class="row">
+      <button id="start" disabled>Start game</button>
+      <button id="showScores" class="ghost">Scoreboard</button>
+    </div>
+    <p class="hint">WASD to move. Mouse to aim. Hold click to attack.</p>
+  </section>
+
+  <section id="game" class="hidden">
+    <div id="hud">
+      <div class="bar"><i id="hp"></i><span id="hpt"></span></div>
+      <div>Wave <b id="wave">0/10</b></div>
+      <div>Kills <b id="kills">0</b></div>
+      <div>Score <b id="score">0</b></div>
+      <div>Time <b id="time">0:00</b></div>
+    </div>
+    <div id="bossbar" class="hidden">
+      <b id="bossname">Boss</b>
+      <div class="bar"><i id="bosshp"></i><span id="bosshpt"></span></div>
+    </div>
+    <canvas id="c" width="1200" height="760"></canvas>
+    <div id="overlay" class="hidden"></div>
+  </section>
+
+  <section id="scores" class="screen hidden">
+    <h1>Scoreboard</h1>
+    <ol id="list"></ol>
+    <button id="back">Back to menu</button>
+  </section>
+
+</main>
+<script src="game.js"></script>
+</body>
+</html>
